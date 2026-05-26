@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.lubiasystem.projectshoestorearchives.controller.LoginController">
+   <children>
+      <Label layoutX="241.0" layoutY="29.0" text="LOGIN">
+         <font>
+            <Font name="Baskerville Old Face" size="36.0" />
+         </font>
+      </Label>
+      <Label layoutX="158.0" layoutY="148.0" text="User Name" />
+      <Label layoutX="158.0" layoutY="218.0" text="Password" />
+      <TextField fx:id="txtUserName" layoutX="247.0" layoutY="144.0" />
+      <Button layoutX="296.0" layoutY="285.0" mnemonicParsing="false" onAction="#onGetInto" text="Get Into" />
+      <PasswordField fx:id="txtPassword" layoutX="248.0" layoutY="214.0" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="10.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.lubiasystem.projectshoestorearchives.controller.InventoryController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+    <Label style="-fx-font-size: 16px; -fx-font-weight: bold;" text="Inventory of Stored Shoes" />
+
+    <!-- Aquí es donde se verán los guardados -->
+    <ListView fx:id="listaDestino" prefHeight="300.0" prefWidth="400.0" />
+
+    <Button onAction="#onCerrar" text="Close" />
+   <Button mnemonicParsing="false" onAction="#onLimpiarHistorial" text="Delete History" />
+   <Label fx:id="lblConteo" text="Label" textFill="#27ae60" />
+   <Label fx:id="lblSumaDinero" text="Label" textFill="#3640c1" />
+</VBox>

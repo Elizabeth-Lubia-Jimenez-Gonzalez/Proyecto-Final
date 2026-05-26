@@ -1,0 +1,16 @@
+[05/05/2026 15:55:56] Andrea [Vestir] -> Final: $650.00
+[05/05/2026 15:56:56] Andrea [Vestir] -> Final: $902.00
+[05/05/2026 18:53:01] Andrea [Tenis] -> Final: $720.00
+[05/05/2026 18:58:56] Klass [Vestir] -> Final: $710.00
+[05/05/2026 19:11:17] Converse [Tenis] -> Precio: $1710.00
+[06/05/2026 07:12:04] Andrea [Tenis] -> Precio: $720.00
+[06/05/2026 07:19:51] Andrea [Tenis] -> Precio: $1710.00
+[06/05/2026 07:25:36] charol [Vestir] -> Precio: $550.00
+[06/05/2026 21:02:35] Converse [Tenis] -> Precio: $1710.00
+[06/05/2026 21:33:13] Converse  [Tenis] -> Precio: $1665.00
+[06/05/2026 21:43:51] Andrea [Sandalia] -> Precio: $160.00
+[07/05/2026 07:12:42] Andrea [Sandalia] -> Precio: $36.00
+[07/05/2026 07:25:34] andrea [Sandalia] -> Precio: $184.00
+[07/05/2026 07:37:59] Andrea [Botas] -> Precio: $920.00
+[13/05/2026 02:03:31] Andrea [Boots] -> Precio: $920.00
+[24/05/2026 13:45:57] Klass [Boots] -> Precio: $1035.00
